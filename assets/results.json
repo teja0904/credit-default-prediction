@@ -1,0 +1,46 @@
+{
+  "lgbm": {
+    "auc": "0.8658 +/- 0.0041",
+    "avg_precision": "0.4032",
+    "brier_score": "0.1411",
+    "log_loss": "0.4430"
+  },
+  "xgb": {
+    "auc": "0.8659 +/- 0.0040",
+    "avg_precision": "0.4031",
+    "brier_score": "0.1405",
+    "log_loss": "0.4411"
+  },
+  "logistic": {
+    "auc": "0.8642 +/- 0.0043",
+    "avg_precision": "0.3907",
+    "brier_score": "0.1449",
+    "log_loss": "0.4570"
+  },
+  "best_model": "xgb",
+  "n_folds": 5,
+  "n_features": 115,
+  "n_samples": 150000,
+  "positive_rate": "0.0668",
+  "lgbm_tuned_params": {
+    "learning_rate": 0.04025192252635066,
+    "num_leaves": 63,
+    "max_depth": 4,
+    "min_child_samples": 69,
+    "subsample": 0.6682096494749166,
+    "colsample_bytree": 0.5325257964926398,
+    "reg_alpha": 6.24513957474307,
+    "reg_lambda": 7.286653737491043,
+    "min_split_gain": 0.8083973481164611
+  },
+  "xgb_tuned_params": {
+    "learning_rate": 0.013365110094501875,
+    "max_depth": 4,
+    "min_child_weight": 57,
+    "subsample": 0.8072401959587084,
+    "colsample_bytree": 0.6883504100417278,
+    "reg_alpha": 1.8396473620825684,
+    "reg_lambda": 6.000514026298096,
+    "gamma": 1.5647055726999888
+  }
+}
